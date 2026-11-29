@@ -36,7 +36,7 @@ const DIET_BLOGS = [
     { name: 'Sergejs Zahovskis', title: 'Enter the matrix: How Computers Count', tag: 'Systems', consent: true, url: 'https://0shean.github.io/binary-world-blog/' },
     { name: 'Shreyas Parida', title: 'How Does The Internet Find A Website?', tag: 'Networking', consent: false, url: 'https://shreyasfc.github.io/', cover: '/assets/teaching/diet-blog-2026/Shreyas_Parida.png' },
     { name: 'Sophia Kacem', title: 'Cryptex', tag: 'Security', consent: true, url: 'https://soso420.github.io/blog-Diffie-Hellman.github.io/character-select.html' },
-    { name: 'Wanglei Shen', title: 'EyeTrack Explorer', tag: 'Sensing', consent: true, url: 'https://belown.github.io/individual_blog/', award: 'honorable' },
+    { name: 'Wanglei Shen', title: 'EyeTrack Explorer', tag: 'Sensing', consent: true, url: 'https://belown.github.io/EyeTrack_Explorer/', award: 'honorable' },
     { name: 'Xiaozihan Wang', title: 'The Online Minimization Knapsack Problem & an O(log Δ)-Competitive Algorithm', tag: 'Algorithms', consent: true, url: 'https://minimal-backpack-problem-blog.vercel.app/', award: 'honorable' },
     { name: 'Zihan Li', title: 'The Meaning Machine: How Search Engines Read Your Mind', tag: 'NLP', consent: true, url: 'https://nickoverxx11-create.github.io/demo/' },
 ];
