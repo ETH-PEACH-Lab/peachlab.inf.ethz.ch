@@ -3,6 +3,8 @@ const repoName='peachlab.inf.ethz.ch'
 const useBasePath = process.env.GITHUB_PAGES === "true" && process.env.NODE_ENV === "production";
 
 const nextConfig = {
+    // Keep production builds from overwriting the running development server's chunks.
+    distDir: process.env.NODE_ENV === "development" ? ".next-dev" : ".next",
     webpack(config) {
       config.module.rules.push({
         test: /\.svg$/,
@@ -11,7 +13,7 @@ const nextConfig = {
       return config;
     },
     output: "export", // Required for `next export`
-    trailingSlash: true,    
+    trailingSlash: true,
     images: {
       unoptimized: true, // Required for GitHub Pages, since no Image Optimization
     },
@@ -21,6 +23,6 @@ const nextConfig = {
       NEXT_PUBLIC_BASE_PATH: useBasePath ? `/${repoName}` : "",
     },
   };
-  
+
   module.exports = nextConfig;
-  
+

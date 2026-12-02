@@ -56,6 +56,15 @@
     "avatar": "/assets/daniel"
   },
   {
+    "name": "Ahana Ghosh",
+    "status": "current",
+    "title": "Postdoc",
+    "topics": "AI · Learning · Human–AI collaboration",
+    "affiliation": "ETH Zürich",
+    "avatar": "/assets/ahana_2026.jpg",
+    "link": "https://ahanag.com/"
+  },
+  {
     "name": "Gustavo Umbelino",
     "status": "left",
     "title": "Postdoc",
